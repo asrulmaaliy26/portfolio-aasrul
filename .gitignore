@@ -124,3 +124,5 @@ _modules/*
 
 /results/
 /phpunit.xml
+backend/php-ci4/.env
+backend/php-ci4/vendor/
