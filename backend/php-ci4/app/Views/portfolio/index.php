@@ -90,8 +90,8 @@
             <div class="bento-label">Pengguna SIAKAD & Higo</div>
           </div>
           <div class="bento-card red-tint">
-            <div class="bento-num">6<span>+</span></div>
-            <div class="bento-label">Sistem & Layanan Aktif</div>
+            <div class="bento-num">68<span>+</span></div>
+            <div class="bento-label">GitHub Repositories</div>
           </div>
           <div class="bento-card red-tint">
             <div class="bento-num">24<span>/7</span></div>
